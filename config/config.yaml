@@ -1,0 +1,23 @@
+# Ingestion Configurations
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+
+  # Assets we want to track
+  symbols:
+    - "BTC/USD"
+    - "ETH/USD"
+
+  # Timeframes we want to collect
+  timeframes:
+    - "1h"
+    - "1d"
+
+  # The default global start date if no local cache exists
+  default_start_date: "2023-01-01T00:00:00Z"
+
+# Validation Configurations
+validation:
+  max_stale_bars: 24
+  z_score_threshold: 6.0
+  volatility_window: 20
